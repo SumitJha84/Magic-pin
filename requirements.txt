@@ -1,0 +1,1 @@
+# Vera uses only Python's standard library; no pip packages are required.
